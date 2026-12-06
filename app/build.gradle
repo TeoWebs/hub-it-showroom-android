@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.hubit.showroom'; compileSdk 35
+ defaultConfig { applicationId 'com.hubit.showroom'; minSdk 26; targetSdk 34; versionCode 13; versionName '1.3' }
+}
